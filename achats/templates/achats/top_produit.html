@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top_Produit</title>
+</head>
+<body>
+    <h1>Top produit</h1>
+{% if top %}
+    <p>Produit le plus acheté : <strong>{{ top.produit__nom }}</strong> ({{ top.nombre_achats }} achats)</p>
+{% else %}
+    <p>Aucun achat enregistré.</p>
+{% endif %}
+<a href="{% url 'historique' %}">Retour à l'historique</a>
+
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajout achat</title>
+</head>
+<body>
+    <h1>Ajouter un achat</h1>
+<form method="post">
+    {% csrf_token %}
+    <h2>Produit</h2>
+    {{ produit_form.as_p }}
+    <h2>Achat</h2>
+    {{ achat_form.as_p }}
+    <button type="submit">Ajouter</button>
+</form>
+<a href="{% url 'historique' %}">Voir historique</a>
+
+</body>
+</html>

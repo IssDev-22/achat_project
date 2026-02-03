@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historique</title>
+</head>
+<body>
+    <h1>Historique des achats</h1>
+<table border="1">
+    <tr>
+        <th>Produit</th>
+        <th>Prix</th>
+        <th>Date</th>
+    </tr>
+    {% for achat in achats %}
+    <tr>
+        <td>{{ achat.produit.nom }}</td>
+        <td>{{ achat.produit.prix }}</td>
+        <td>{{ achat.date_achat }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+<p><strong>Total dépense:</strong> {{ total_depense }}</p>
+<a href="{% url 'ajouter_achat' %}">Ajouter un nouvel achat</a><br>
+<a href="{% url 'top_produit' %}">Voir top produit</a>
+
+</body>
+</html>
